@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Data artifacts — all regenerable. Rebuild with:
+#   python -m ingest.download
+#   python -m ingest.sackmann
+#   python -m features.build
+#   python -m models.train
+tennis/data/*.db
+tennis/data/*.db-wal
+tennis/data/*.db-shm
+tennis/data/*.parquet
+tennis/data/*.joblib
+tennis/data/*.log
+tennis/data/*.json
+
+# OS
+.DS_Store
+Thumbs.db
